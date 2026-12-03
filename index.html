@@ -299,7 +299,7 @@ const R = {
  b5:{n:"Crepes de trigo sarraceno con tahini y AOVE",c:"b",t:"15 min (+ remojo la noche antes)",prev:"sarraceno",
   ing:[["Trigo sarraceno en grano",50,"g","cer"],["Yogur de coco 100% natural",80,"g","des"],["Tahini",0,"","des"],AOVE,SAL],
   st:["La noche anterior, pon el trigo sarraceno en remojo con agua.","Por la mañana, cuélalo, lávalo y bátelo con un poco de agua y una pizca de sal rosa hasta tener una masa fluida.","Haz los crepes en la sartén con unas gotas de AOVE, vuelta y vuelta.","Úntalos con tahini o AOVE. Antes, la fruta con yogur de coco."],
-  nota:"Sin huevo: así el huevo queda solo para comidas y cenas y no se repite en días seguidos."},
+  nota:"Sin huevo: así el huevo queda solo para comidas y cenas y no se repite en días seguidos. También puedes hacerlos con harina de trigo sarraceno en vez de grano y te ahorras el remojo."},
 
  cf1:{n:"Merluza al horno con patata y judías verdes",c:"cf",t:"35 min",prev:"patata",plate:["Judías verdes y cebolla","Patata cocida y refrigerada","Merluza"],
   ing:[["Merluza",150,"g","pes"],["Patata",1,"ud","ver"],["Judías verdes",150,"g","ver"],["Cebolla",0.5,"ud","ver"],["Limón",0.5,"ud","ver"],["Tomillo",0,"","des"],AOVE],
@@ -412,6 +412,14 @@ const R = {
   ing:[["Harina de trigo sarraceno",50,"g","cer"],["Bebida de arroz o de coco (sin azúcar)",70,"ml","des"],["Yogur de coco 100% natural",100,"g","des"],["Canela de Ceilán",0,"","des"],["Tahini",0,"","des"],AOVE,SAL],
   st:["Mezcla la harina con la bebida vegetal, una cucharadita de AOVE, canela y una pizca de sal.","Cuécela en la gofrera 4–5 min, o tuesta los gofres congelados del batch.","Sírvelos con la fruta del día por encima, el yogur de coco y, si quieres, un poco de tahini."],
   nota:"Necesitas una gofrera. Haz el doble y congela: se tuestan en 2 minutos."},
+ b8:{n:"Gofres de trigo sarraceno con jamón ibérico",c:"b",v3:true,t:"10 min (2 min si están congelados)",
+  ing:[["Harina de trigo sarraceno",50,"g","cer"],["Bebida de arroz o de coco (sin azúcar)",70,"ml","des"],["Jamón ibérico",30,"g","car"],["Yogur de coco 100% natural",80,"g","des"],AOVE,SAL],
+  st:["Empieza por la fruta con unas cucharadas de yogur de coco, mientras tomas la infusión.","Mezcla la harina con la bebida vegetal, una cucharadita de AOVE y una pizca de sal hasta tener una masa espesa.","Cuécela en la gofrera caliente con unas gotas de AOVE, 4–5 min. Si los tienes congelados del batch, a la tostadora.","Sirve los gofres con el jamón ibérico y un hilo de AOVE."],
+  nota:"Jamón ibérico, un día a la semana y solo en el desayuno. Jamón york, no."},
+ b9:{n:"Crepes de harina de sarraceno con el huevo en la masa",c:"b",v3:true,t:"10 min, sin remojo",
+  ing:[["Harina de trigo sarraceno",50,"g","cer"],["Huevos ecológicos",1,"ud","car"],["Yogur de coco 100% natural",80,"g","des"],["Tahini",0,"","des"],AOVE,SAL],
+  st:["Empieza por la fruta con unas cucharadas de yogur de coco, mientras tomas la infusión.","Bate la harina con el huevo, unos 100 ml de agua y una pizca de sal rosa hasta tener una masa fluida.","Sartén caliente con unas gotas de AOVE: vierte la masa fina, vuelta y vuelta.","Úntalos con un poco de tahini o riégalos con AOVE."],
+  nota:"Es la versión rápida de los crepes: con harina en vez de grano no hace falta dejar nada en remojo."},
  cg1:{n:"Guisantes salteados con alcachofas, cebolla y patata",c:"cg",t:"25 min",prev:"patata",plate:["Alcachofas y cebolla","Patata cocida y refrigerada","Guisantes"],
   ing:[["Guisantes (frescos o congelados)",150,"g","ver"],["Alcachofas",3,"ud","ver"],["Cebolla",0.5,"ud","ver"],["Patata",1,"ud","ver"],["Ajo",1,"diente","ver"],["Comino",0,"","des"],AOVE],
   st:["Usa la patata cocida y refrigerada del batch, en dados.","Pocha la cebolla y el ajo, añade las alcachofas en cuartos y cocina 10 min.","Añade los guisantes y un chorrito de agua; 6–8 min (si son congelados, sin descongelar).","Incorpora la patata y el comino y termina con AOVE en crudo. Es plato único."]},
@@ -452,10 +460,13 @@ const SUP_ALL = [
   {id:"taurina",n:"Ergytaurina Detox",d:"Nutergia. Hasta terminar el bote.",p:[2,0,0],fin:true},
   {id:"lase",n:"Ergylase Plus",d:"Enzimas digestivas (Nutergia), justo antes de comer. Hasta terminar el bote.",p:[0,1,1],fin:true},
   {id:"d3",n:"Vitamina D3 & K2 2000 UI",d:"Scientiffic Nutrition",p:[1,0,0]},
-  {id:"syn",n:"Synerviol",d:"Omega 3 y 6 (Nutergia). Durante 3 meses, hasta el 2 de marzo.",p:[1,1,1],until:"2027-03-02"}
+  {id:"syn",n:"Synerviol",d:"Omega 3 y 6 (Nutergia). Durante 3 meses, hasta el 2 de marzo.",p:[1,1,1],until:"2027-03-02"},
+  {id:"cox",n:"Ergycox",d:"Nutergia. Solo si tienes dolor: 1 o 2 con la comida.",p:[0,0,0],dl:"1-2 si dolor"},
+  {id:"fem",n:"Ergyfem Equilibrio",d:"Nutergia. Empiezas cuando se acaben Ergytaurina y Ergylase.",p:[0,2,0],after:["taurina","lase"]},
+  {id:"philus",n:"Ergyphilus Confort",d:"Nutergia. Empiezas cuando se acaben Ergytaurina y Ergylase.",p:[2,0,0],after:["taurina","lase"]}
 ];
 const SUP=[];
-function applySup(){const t=ymd(new Date());SUP.length=0;SUP_ALL.forEach(s=>{if(typeof S!=="undefined"&&S.ended&&S.ended[s.id])return;if(s.until&&t>s.until)return;SUP.push(s)})}
+function applySup(){const t=ymd(new Date());SUP.length=0;SUP_ALL.forEach(s=>{if(typeof S!=="undefined"&&S.ended&&S.ended[s.id])return;if(s.until&&t>s.until)return;if(s.after&&!s.after.every(id=>typeof S!=="undefined"&&S.ended&&S.ended[id]))return;SUP.push(s)})}
 const TOMAS=[{k:"des",n:"Desayuno"},{k:"com",n:"Comida"},{k:"cen",n:"Cena"}];
 
 const STAPLES=[
@@ -480,7 +491,7 @@ const weekNum=mon=>Math.round(Date.UTC(mon.getFullYear(),mon.getMonth(),mon.getD
 /* ---------- Generador semanal ---------- */
 function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function shuffle(arr,r){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-const pool=c=>Object.keys(R).filter(k=>R[k].c===c);
+const pool=c=>Object.keys(R).filter(k=>R[k].c===c&&!R[k].v3);
 const planCache={};
 /* Reglas desde el 23 de noviembre: carne o pescado solo una vez al día, y la misma proteína nunca en días seguidos */
 const RULES_FROM=new Date(2026,10,23);
@@ -502,6 +513,8 @@ function validWeeks(){if(VALID)return VALID;VALID=[];
 /* ---------- Pautas del 2 de diciembre (Eva): se aplican desde el jueves 3 ---------- */
 const RULES2_FROM=new Date(2026,11,3), RULES2_WEEK=new Date(2026,10,30);
 const PHOTO_FROM=new Date(2026,11,2), PHOTO_UNTIL=new Date(2026,11,20);
+/* ---------- 1ª revisión, PDF oficial (2 de diciembre): se aplica desde el lunes 7 ---------- */
+const RULES3_FROM=new Date(2026,11,7);
 let VALID2=null;
 function validWeeks2(){if(VALID2)return VALID2;VALID2=[];
   const LP=uniquePerms(["cf","cf","cc","cc","cl","cl","cg"]),DP=uniquePerms(["df","df","dh","dh","dh","db","dp"]);
@@ -511,14 +524,25 @@ function validWeeks2(){if(VALID2)return VALID2;VALID2=[];
     for(let i=0;i<6&&ok;i++)for(const x of g[i])if(g[i+1].has(x)){ok=false;break}
     if(ok)VALID2.push([L,D,g])}
   return VALID2}
+/* Desde el 7 de diciembre: huevo 1 comida y 2 cenas; pescado 5 veces (2 comidas y 3 cenas); legumbre 2 (lenteja y guisantes) */
+let VALID3=null;
+function validWeeks3(){if(VALID3)return VALID3;let all=[],best=9;
+  const LP=uniquePerms(["cf","cf","ch","cc","cc","cl","cg"]),DP=uniquePerms(["df","df","df","dh","dh","db","dp"]);
+  for(const L of LP)for(const D of DP){const g=[];let ok=true;
+    for(let i=0;i<7;i++){const l=L[i],d=D[i];if((l==="cf"||l==="cc")&&d==="df"){ok=false;break}if(l==="ch"&&d==="dh"){ok=false;break}g.push(groupsOf(l,d))}
+    if(!ok)continue;let pp=0;
+    for(let i=0;i<6&&ok;i++)for(const x of g[i])if(g[i+1].has(x)){if(x==="pes")pp++;else{ok=false;break}}
+    if(!ok||pp>best)continue;if(pp<best){best=pp;all=[]}all.push([L,D,g])}
+  return VALID3=all}
 function genV2(mon,prev,si){
-  const r=rng(weekNum(mon)*104729+7),V=validWeeks2(),pg=groupsOf(R[prev.l].c,R[prev.d].c);
+  const r=rng(weekNum(mon)*104729+7),V=mon>=RULES3_FROM?validWeeks3():validWeeks2(),pg=groupsOf(R[prev.l].c,R[prev.d].c);
   let best=1e9,cands=[];for(const v of V){let c=0;for(const x of v[2][si])if(pg.has(x))c+=(x==="pes"?1:10);if(c<best){best=c;cands=[v]}else if(c===best)cands.push(v)}
   const [L,D]=cands[Math.floor(r()*cands.length)];
   const w=weekNum(mon),base=rng(424242),order={};Object.keys(CAT).forEach(c=>order[c]=shuffle(pool(c),base));
   const want=(arr,c)=>arr.filter(x=>x===c).length;
   const pick={};[...new Set(L.concat(D))].forEach(c=>{const k=want(L,c)+want(D,c),o=order[c];pick[c]=Array.from({length:k},(_,j)=>o[(w*k+j)%o.length])});
-  const B=shuffle(["b6","b7","b7","b3","b3","b4","b5"],r),days=[];
+  const V3=mon>=RULES3_FROM,B=shuffle(V3?["b8","b7","b7","b3","b3","b9","b5"]:["b6","b7","b7","b3","b3","b4","b5"],r),days=[];
+  if(V3){const j=B.indexOf("b9");if(D[j]==="dh"||L[j]==="ch"){const k=[0,1,2,3,4,5,6].find(i=>D[i]!=="dh"&&L[i]!=="ch"&&B[i]!=="b8");if(k!==undefined){B[j]=B[k];B[k]="b9"}}}
   for(let i=0;i<7;i++){const b=B[i];
     days.push({b,l:pick[L[i]].shift(),d:pick[D[i]].shift(),bfFruit:b==="b3"?null:FRUIT_BF[Math.floor(r()*FRUIT_BF.length)],mm:i%2===0?"Piña":"Papaya",
       mer:FRUIT_MER[Math.floor(r()*FRUIT_MER.length)],inf:INF_BF[(i+w)%3],inf2:i%2?"Infusión de romero":"Yogi Tea Digestive"})}
@@ -529,7 +553,7 @@ function planFor(mon){const key=ymd(mon);if(planCache[key])return planCache[key]
   else if(key===ymd(RULES2_WEEK)){const old=planOld(mon);res=old.slice(0,3).concat(genV2(mon,old[2],3).slice(3))}
   else res=planOld(mon);
   return planCache[key]=res}
-const nutChip=()=>selDate>=PHOTO_FROM?`<span class="fchip"><span class="e">🌰</span>+ un puñado de frutos secos (15 g)</span>`:"";
+const nutChip=w=>selDate>=RULES3_FROM?(w==="mm"?`<span class="fchip"><span class="e">🌰</span>+ un puñado de almendras al natural o castañas</span>`:""):selDate>=PHOTO_FROM?`<span class="fchip"><span class="e">🌰</span>+ un puñado de frutos secos (15 g)</span>`:"";
 const photoChip=()=>selDate>=PHOTO_FROM&&selDate<=PHOTO_UNTIL?`<span class="fchip"><span class="e">📸</span>Haz una foto del plato</span>`:"";
 function planOld(mon){
 
@@ -609,7 +633,7 @@ const FEST={"2026-12-08":"Inmaculada","2026-12-24":"Nochebuena","2026-12-25":"Na
 
 /* ---------- Iconos y colores ---------- */
 const CC={cf:"var(--mar)",df:"var(--mar)",ch:"var(--curcuma)",dh:"var(--curcuma)",cc:"var(--papaya)",cl:"var(--lenteja)",cg:"var(--lenteja)",db:"var(--salvia)",dp:"var(--salvia)",dv:"var(--salvia)",b:"var(--trigo)",fut:"var(--lenteja)"};
-const EM={b1:"🥞",b2:"🍞",b3:"🥣",b4:"🍞",b5:"🥞",b6:"🧇",b7:"🧇",cg1:"🫛",cg2:"🫛",cg3:"🫛",db1:"🍆",db2:"🍆",dp1:"🫑",dp2:"🫑",cf1:"🐟",cf2:"🐟",cf3:"🦑",cf4:"🐠",cf5:"🐟",ch1:"🍳",ch2:"🥚",ch3:"🍳",cc1:"🍗",cc2:"🍛",cc3:"🍲",cc4:"🥘",cl1:"🍲",cl2:"🥘",cl3:"🍝",df1:"🐟",df2:"🦪",df3:"🐟",df4:"🦑",df5:"🐟",dh1:"🍳",dh2:"🥚",dh3:"🥚",dv1:"🍜",dv2:"🌯",dv3:"🥕",dv4:"🍝",dv5:"🎃",fut1:"🫘",fut2:"🫘"};
+const EM={b1:"🥞",b2:"🍞",b3:"🥣",b4:"🍞",b5:"🥞",b6:"🧇",b7:"🧇",b8:"🧇",b9:"🥞",cg1:"🫛",cg2:"🫛",cg3:"🫛",db1:"🍆",db2:"🍆",dp1:"🫑",dp2:"🫑",cf1:"🐟",cf2:"🐟",cf3:"🦑",cf4:"🐠",cf5:"🐟",ch1:"🍳",ch2:"🥚",ch3:"🍳",cc1:"🍗",cc2:"🍛",cc3:"🍲",cc4:"🥘",cl1:"🍲",cl2:"🥘",cl3:"🍝",df1:"🐟",df2:"🦪",df3:"🐟",df4:"🦑",df5:"🐟",dh1:"🍳",dh2:"🥚",dh3:"🥚",dv1:"🍜",dv2:"🌯",dv3:"🥕",dv4:"🍝",dv5:"🎃",fut1:"🫘",fut2:"🫘"};
 const PAPAYA='<svg viewBox="0 0 32 32" width="1.15em" height="1.15em" style="vertical-align:-0.2em" aria-hidden="true"><ellipse cx="16" cy="16" rx="11" ry="14" fill="#F2A33A"/><ellipse cx="16" cy="16" rx="8" ry="11" fill="#F07A4A"/><ellipse cx="16" cy="17" rx="3.4" ry="6" fill="#4A2E2A"/><circle cx="15" cy="14" r="1" fill="#2a1a18"/><circle cx="17" cy="18" r="1" fill="#2a1a18"/></svg>';
 const FE={"Piña":"🍍","Papaya":PAPAYA,"Mango":"🥭","Plátano":"🍌","Pera":"🍐","Manzana":"🍏","Arándanos":"🫐","Frutos rojos (sin fresas, valen congelados)":"🍒","Compota de manzana casera":"🍎"};
 const fe=f=>FE[f]&&FE[f].startsWith("<")?FE[f]:`<span class="e">${FE[f]||"🍎"}</span>`;
@@ -691,16 +715,16 @@ function renderHoy(){
   ${mealCard({key:"m-des",cc:CC.b,badgeHtml:badge(day.b),k:"Desayuno",tm:S.times.des,title:R[day.b].n,rec:day.b,c,
      extra:`${day.bfFruit?`<div>Empieza por la fruta, con yogur de coco:</div>${fchip(day.bfFruit)}`:`<p class="note">${esc(R[day.b].t)}</p>`}${day.b==="b3"?`<span class="fchip"><span class="e">💪</span>+ 1 cacito de proteína vegana</span>`:""}${photoChip()}${supPills(dk,"des")}`})}
   ${mealCard({key:"m-mm",cc:"var(--curcuma)",badgeHtml:`<span class="badge" style="--cc:var(--curcuma)">${fe(day.mm)}</span>`,k:"Media mañana",title:`Un trozo de ${day.mm.toLowerCase()}`,c,
-     extra:`<p class="note">Activa las enzimas digestivas antes de comer.</p>${nutChip()}`})}
+     extra:`<p class="note">Activa las enzimas digestivas antes de comer.</p>${nutChip("mm")}`})}
   ${mealCard({key:"m-com",cc:CC[L.c],badgeHtml:badge(day.l),k:`Comida ${tagHtml(day.l)}`,tm:S.times.com,title:L.n,rec:day.l,c,
-     extra:`${bcChip(day.l)}<p class="note"><span class="e">🍋</span> Bebe agua con limón mientras comes.${SUP.some(s=>s.id==="lase")?" Justo antes del primer bocado, el Ergylase.":""}</p>
+     extra:`${bcChip(day.l)}<p class="note"><span class="e">🍋</span> ${selDate>=RULES3_FROM?"Antes de comer, un vaso de agua con 2 gotitas de limón: ayuda a tu vesícula. Come despacio y mastica bien.":"Bebe agua con limón mientras comes."}${SUP.some(s=>s.id==="lase")?" Justo antes del primer bocado, el Ergylase.":""}</p>
        <div class="plate-wrap"><button type="button" class="platebtn" data-rec="${day.l}" aria-label="Ver receta">${plateSvg(isLeg)}</button>
        <div class="plate-legend"><div><span class="k" style="background:var(--salvia)"></span>${esc(L.plate[0])}</div><div><span class="k" style="background:var(--curcuma)"></span>${esc(L.plate[1])}</div><div><span class="k" style="background:${isLeg?"var(--lenteja)":"var(--papaya)"}"></span>${isLeg?"Legumbre, plato único":esc(L.plate[2])}</div></div></div>
        <span class="fchip"><span class="e">🍵</span>${esc(day.inf2)}</span><span class="fchip"><span class="e">🚫</span>Sin pan ni postre</span>${photoChip()}${supPills(dk,"com")}`})}
-  ${mealCard({key:"m-mer",cc:"var(--papaya)",badgeHtml:`<span class="badge" style="--cc:var(--papaya)">${fe(day.mer)}</span>`,k:selDate>=PHOTO_FROM?"Merienda":"Merienda, opcional",title:day.mer,c,
-     extra:`<p class="note">${selDate>=PHOTO_FROM?"Fruta con un puñado de frutos secos.":"Sobre todo si cenas pronto."}</p>${nutChip()}`})}
+  ${mealCard({key:"m-mer",cc:"var(--papaya)",badgeHtml:`<span class="badge" style="--cc:var(--papaya)">${fe(day.mer)}</span>`,k:selDate>=PHOTO_FROM&&selDate<RULES3_FROM?"Merienda":"Merienda, opcional",title:day.mer,c,
+     extra:`<p class="note">${selDate>=PHOTO_FROM&&selDate<RULES3_FROM?"Fruta con un puñado de frutos secos.":"Sobre todo si cenas pronto."}</p>${nutChip("mer")}`})}
   ${mealCard({key:"m-cen",cc:CC[R[day.d].c],badgeHtml:badge(day.d),k:`Cena ${tagHtml(day.d)}`,tm:S.times.cen,title:R[day.d].n,rec:day.d,c,
-     extra:`${bcChip(day.d)}<p class="note">Medio plato de verdura cocinada. Sin carne ni embutido por la noche.</p><p class="note"><span class="e">🍋</span> Agua con limón mientras cenas.</p>${photoChip()}${supPills(dk,"cen")}`})}
+     extra:`${bcChip(day.d)}<p class="note">Medio plato de verdura cocinada. Sin carne ni embutido por la noche.</p><p class="note"><span class="e">💧</span> ${selDate>=RULES3_FROM?"Un vaso de agua antes de cenar.":"Agua con limón mientras cenas."}</p>${photoChip()}${supPills(dk,"cen")}`})}
   ${prepCard(dk,c)}
   <div class="card"><h3><span class="e">💧</span> Agua</h3><p class="muted small">${water} de 8 vasos. Sube poco a poco hasta los 2 litros.</p>
     <div class="water">${Array.from({length:8},(_,i)=>`<button type="button" class="glass" data-w="${i+1}" aria-pressed="${i<water}" aria-label="${i+1} vasos"></button>`).join("")}</div></div>
@@ -744,13 +768,13 @@ function renderSup(){
   ${nowBanner(dk)}
   ${TOMAS.map((t,ti)=>`<div class="card"><div class="tomah"><h3><span class="e">${TE[t.k]}</span> ${t.n}</h3><span class="muted small">${S.times[t.k]}</span></div>
     ${SUP.filter(s=>s.p[ti]>0).map(s=>{const k=`s-${t.k}-${s.id}`;return `<button type="button" class="item" data-ck="${k}" aria-pressed="${!!c[k]}"><span class="tick sm" aria-hidden="true">${CHECK}</span><span class="nm"><b>${s.p[ti]}</b> ${esc(s.n)}</span></button>`}).join("")}
-    ${t.k!=="des"?'<p class="note">El Ergylase, justo antes de empezar a comer.</p>':""}</div>`).join("")}
+    ${t.k!=="des"&&SUP.some(s=>s.id==="lase")?'<p class="note">El Ergylase, justo antes de empezar a comer.</p>':""}${t.k==="com"?'<p class="note">Ergycox: solo si tienes dolor, 1 o 2 con la comida.</p>':""}</div>`).join("")}
   <div class="section"><h2>Últimos 7 días</h2>
     <div class="streak">${last7.map(d=>{const cc=S.checks[ymd(d)]||{};const n=DAY_KEYS.filter(k=>k.startsWith("s-")&&cc[k]).length;
       return `<div class="d"><div class="b"><i style="height:${Math.round(n/total*100)}%"></i></div>${DOW[dowIdx(d)].slice(0,2)}</div>`}).join("")}</div></div>
   <div class="section"><h2>Tu pauta</h2>
-    <div class="card">${SUP_ALL.map(s=>`<div class="sup"><div><b>${esc(s.n)}</b>${SUP.includes(s)?"":` <span class="tag">Terminado</span>`}<div class="muted small">${esc(s.d)}</div>${s.fin?`<button type="button" class="todaylink" data-endsup="${s.id}">${S.ended&&S.ended[s.id]?"Lo vuelvo a tomar":"Ya se acabó el bote"}</button>`:""}</div><div><div class="dose">${s.p.join("-")}</div><div class="dosekey"><span>des.</span><span>com.</span><span>cena</span></div></div></div>`).join("")}</div>
-    <p class="muted small">Pautas del 2 de diciembre: Ergyprotect pasa a 2-0-0, Ergylase y Ergytaurina hasta terminar el bote, y Synerviol durante 3 meses. Cuando se acabe un bote, márcalo y desaparecerá de tus tomas.</p></div>
+    <div class="card">${SUP_ALL.map(s=>`<div class="sup"><div><b>${esc(s.n)}</b>${SUP.includes(s)?"":s.after?` <span class="tag">Más adelante</span>`:` <span class="tag">Terminado</span>`}<div class="muted small">${esc(s.d)}</div>${s.fin?`<button type="button" class="todaylink" data-endsup="${s.id}">${S.ended&&S.ended[s.id]?"Lo vuelvo a tomar":"Ya se acabó el bote"}</button>`:""}</div><div><div class="dose">${s.dl||s.p.join("-")}</div><div class="dosekey"><span>des.</span><span>com.</span><span>cena</span></div></div></div>`).join("")}</div>
+    <p class="muted small">1ª revisión (2 de diciembre): Ergyprotect 2-0-0, Ergylase y Ergytaurina hasta terminar el bote (no compres más), Synerviol durante 3 meses y Ergycox solo si hay dolor. Cuando marques que se han acabado Ergytaurina y Ergylase, entran solos en tus tomas Ergyfem Equilibrio (0-2-0) y Ergyphilus Confort (2-0-0).</p></div>
   <div class="section"><h2><span class="e">⏰</span> Avisos</h2>
     <p class="small">Con la app abierta te avisa arriba cuando toca una toma o preparar lo de mañana. Para el aviso con el móvil bloqueado, usa el archivo de calendario Avisos mi plan.</p>
     <div class="times">${TOMAS.map(t=>`<label>${t.n}<input type="time" data-time="${t.k}" value="${S.times[t.k]}"></label>`).join("")}</div>
@@ -780,7 +804,8 @@ function shoppingFor(mon){
   days.forEach(d=>[d.b,d.l,d.d].forEach(id=>R[id].ing.forEach(i=>add(...i))));
   const fp={};days.forEach(d=>[d.bfFruit,d.mm,d.mer].filter(Boolean).forEach(f=>{const real=FRUIT[f]&&FRUIT[f].as?FRUIT[f].as:f;fp[real]=(fp[real]||0)+1}));
   Object.entries(fp).forEach(([f,n])=>{const info=FRUIT[f];if(info.u==="g")add(f,n*info.g,"g","fru");else add(f,Math.ceil(n/info.per),"ud","fru")});
-  {const n=days.filter((d,i)=>addDays(mon,i)>=RULES2_FROM).length;if(n)add("Frutos secos naturales (nueces, almendras, avellanas)",n*30,"g","des")}
+  {const n=days.filter((d,i)=>addDays(mon,i)>=RULES2_FROM&&addDays(mon,i)<RULES3_FROM).length;if(n)add("Frutos secos naturales (nueces, almendras, avellanas)",n*30,"g","des")}
+  {const n=days.filter((d,i)=>addDays(mon,i)>=RULES3_FROM).length;if(n)add("Almendras al natural o castañas",n*20,"g","des")}
   STAPLES.forEach(([n,a])=>{if(!Object.values(items).some(it=>it.name===n))pantry[n]=a});
   Object.values(items).forEach(it=>{delete pantry[it.name]});
   return {items:Object.values(items),pantry};
@@ -824,7 +849,7 @@ const BC={cf1:[["patata",1]],cf2:[["quinoa",60]],cf3:[["arrozint",60]],cf4:[["bo
   ch1:[["patata",1]],ch2:[["quinoa",60],["huevo",2]],ch3:[["boniato",1]],cc1:[["boniato",1]],cc2:[["arrozrojo",60]],cc3:[["guiso",1]],cc4:[["quinoa",60]],
   cl1:[["guiso",1]],cl2:[["guiso",1]],df1:[["crema","Crema de calabacín y puerro"]],df2:[["menestra",1]],df3:[["crema","Puré de coliflor"]],
   dh1:[["crema","Crema de puerro y calabacín"]],dh3:[["menestra",1],["codorniz",9]],dv3:[["crema","Crema de calabaza"],["hummus",1]],
-  dv5:[["crema","Crema de calabaza y zanahoria"]],cg1:[["patata",1]],cg2:[["arrozint",50]],cg3:[["guiso",1]],b6:[["gofres",1]],b7:[["gofres",1]],db1:[["asado",1]],dp1:[["asado",1]],b3:[["porridge",1]],b1:[["crepes",1]],b5:[["crepes",1]],dv2:[["crepes",1]]};
+  dv5:[["crema","Crema de calabaza y zanahoria"]],cg1:[["patata",1]],cg2:[["arrozint",50]],cg3:[["guiso",1]],b6:[["gofres",1]],b7:[["gofres",1]],b8:[["gofres",1]],db1:[["asado",1]],dp1:[["asado",1]],b3:[["porridge",1]],b1:[["crepes",1]],b5:[["crepes",1]],dv2:[["crepes",1]]};
 const GR={quinoa:["quinoa",15],arrozrojo:["arroz rojo",35],arrozint:["arroz integral",35]};
 const yList=a=>{a=[...new Set(a)];return a.length<2?a.join(""):a.slice(0,-1).join(", ")+" y "+a[a.length-1]};
 const sessionOf=d=>{const mon=mondayOf(d),i=dowIdx(d);return i<=2?{mon,w:0,rel:i}:{mon,w:1,rel:i-3}};
@@ -968,7 +993,7 @@ function openRecipe(id,back){const r=R[id];
   <h3 style="margin-top:16px">Paso a paso</h3><ol>${r.st.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
   ${r.nota?`<div class="card sun small"><span class="e">💡</span> ${esc(r.nota)}</div>`:""}
   <p class="muted small">Usa especias (cúrcuma, jengibre, tomillo, romero) en lugar de mucha sal. Sin microondas.</p>`)}
-function openAvoid(){const A=[["🥛","Lácteos","Queso, yogur, leche, nata, helado. Tampoco sin lactosa."],["🌾","Gluten","Trigo, centeno, espelta, kamut, cebada y avena."],["🍬","Azúcar y edulcorantes","Ni sacarina, ni stevia, ni miel."],["🍪","Grasas trans y procesados","Galletas, bollería, patatas fritas, margarinas, comida rápida."],["☕","Bebidas","Alcohol, refrescos, café, zumos (naturales o no) y kombucha."],["🥓","Carnes","Fritos y rebozados, carne roja, cerdo, embutidos y ahumados. Excepción: jamón york en un desayuno a la semana."],["🍅","Frutas y verduras","Naranja, fresas, kiwi, tomate, lechuga y frutas secas (dátiles, pasas). Pimiento y berenjena, solo una vez por semana cada uno."],["🥜","Frutos secos","Solo un puñado (unos 15 g) con la fruta de media mañana y de la merienda. Nada de cacahuetes."],["🍕","Cereales y harinas","Maíz, levaduras (pan, pizza), harinas refinadas, arroz blanco, pasta blanca y arroz basmati."],["🍫","Otros","Chocolate y cacao. Conservas, mejor en cristal. Emperador y pez espada."]];
+function openAvoid(){const A=[["🥛","Lácteos","Queso, yogur, leche, nata, helado. Tampoco sin lactosa."],["🌾","Gluten","Trigo, centeno, espelta, kamut, cebada y avena."],["🍬","Azúcar y edulcorantes","Ni sacarina, ni stevia, ni miel."],["🍪","Grasas trans y procesados","Galletas, bollería, patatas fritas, margarinas, comida rápida."],["☕","Bebidas","Alcohol, refrescos, café, zumos (naturales o no) y kombucha. Infusiones de menta tampoco."],["🥓","Carnes","Fritos y rebozados, carne roja, cerdo, embutidos y ahumados. "+(selDate>=RULES3_FROM?"Excepciones: jamón ibérico un día a la semana (jamón york no) y pavo natural >95%, solo ocasional.":"Excepción: jamón york en un desayuno a la semana.")],["🍅","Frutas y verduras","Naranja, fresas, kiwi, tomate, lechuga y frutas secas (dátiles, pasas). Pimiento y berenjena, solo una vez por semana cada uno."],["🥜","Frutos secos",selDate>=RULES3_FROM?"Cacahuetes, pistachos y el resto de frutos secos y semillas. Solo un puñado de almendras al natural o castañas a media mañana.":"Solo un puñado (unos 15 g) con la fruta de media mañana y de la merienda. Nada de cacahuetes."],["🍕","Cereales y harinas","Maíz, levaduras (pan, pizza), harinas refinadas, arroz blanco, pasta blanca y arroz basmati."],["🍫","Otros","Chocolate y cacao. Conservas, mejor en cristal. Emperador y pez espada."]];
   openSheet(`<div class="avoid"><h2 id="sheetTitle">Qué evitar en esta fase</h2>${A.map(a=>`<h3><span class="e">${a[0]}</span> ${a[1]}</h3><p>${a[2]}</p>`).join("")}<div class="card small"><span class="e">✉️</span> ¿Dudas cortas? Escribe a Eva a info@kineva.es.</div></div>`)}
 sheetBg.addEventListener("click",closeSheet);
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
